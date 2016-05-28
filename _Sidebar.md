@@ -1,1 +1,3 @@
-[Setup](#Setup)
+[Setup](#setup)
+[API](#api)
+[Examples](#examples)
