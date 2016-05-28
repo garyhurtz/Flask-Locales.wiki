@@ -1,5 +1,3 @@
-# Examples
-
 ## Baseline Examples
 
 ### Flask *render_template*:
