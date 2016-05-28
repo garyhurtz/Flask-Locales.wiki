@@ -1,1 +1,1 @@
-[Setup](wiki#Setup)
+[Setup](#Setup)
