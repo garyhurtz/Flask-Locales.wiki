@@ -1,6 +1,4 @@
-# Flask-Locales
-
-A Flask Extension that leverages Jinja's built-in template inheritance and context functionality to implement simple and organized document localization.
+Flask-Locales is A Flask Extension that leverages Jinja's built-in template inheritance and context functionality to implement simple and organized document localization.
 
 Provides several options for how localized content is implemented, providing flexibility in how each page is organized, and also allowing that organization to evolve with a project. Localized content can be implemented as simple alternate templates, be located within child templates, or loaded from files on the filesystem.
 
