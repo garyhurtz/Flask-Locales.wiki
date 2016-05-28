@@ -1,5 +1,3 @@
-# Setup
-
 Flask extensions can be set up several ways, but in general looks something like this:
 
     from flask import Flask
